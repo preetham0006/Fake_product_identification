@@ -1,0 +1,2 @@
+# This project uses Node.js (Hardhat + React + Express).
+# No Python runtime dependencies are required.

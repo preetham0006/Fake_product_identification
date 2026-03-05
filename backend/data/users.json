@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1772702230652",
+    "name": "Manager One",
+    "email": "manager@example.com",
+    "passwordHash": "$2a$10$jYkEiRqnTtR73BIflBF9VuMDmLXWVxHgYs.Jfba7CTE.WwCPJUTkm",
+    "role": "manager",
+    "createdAt": "2026-03-05T09:17:10.652Z"
+  },
+  {
+    "id": "1772702388771",
+    "name": "Preetham",
+    "email": "preetham@gmail.com",
+    "passwordHash": "$2a$10$RNYdelXBkFwEfmMur73KBOXWqf8KzKRWAqn7E51QTW3rVXnh118U6",
+    "role": "manager",
+    "createdAt": "2026-03-05T09:19:48.771Z"
+  },
+  {
+    "id": "1772702463335",
+    "name": "Hark",
+    "email": "hark@gmail.com",
+    "passwordHash": "$2a$10$iKZXv.KXXdbFU3fYeG97PuK.aqttXuUbKxVSjhliVAJRVyL1c0gjy",
+    "role": "customer",
+    "createdAt": "2026-03-05T09:21:03.335Z"
+  },
+  {
+    "id": "1772704693632",
+    "name": "Jack",
+    "email": "jackie@gmail.com",
+    "passwordHash": "$2a$10$dMa5R16texQQLuGhYdkmROzT6NJwY93US8TnsDKR0v5rBninchkCi",
+    "role": "customer",
+    "createdAt": "2026-03-05T09:58:13.632Z"
+  }
+]
